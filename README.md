@@ -1,2 +1,3 @@
 # my-demo
-this is my first git hub demo 
+This is my first git hub demo 
+author Omar Faruk
